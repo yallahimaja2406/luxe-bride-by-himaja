@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Luxe Bride By Himaja — premium bridal makeup, beauty services and wedding styling.">
+<title>Luxe Bride By Himaja | Bridal Beauty</title>
+<style>
+:root{--bg:#100e0d;--panel:#1b1715;--gold:#d8b477;--cream:#f7efe2;--muted:#c8bcae;--rose:#b97879}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+header{position:sticky;top:0;z-index:5;background:#100e0df2;border-bottom:1px solid #4b3927;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{color:var(--gold);font-size:1.15rem;letter-spacing:2px;text-transform:uppercase}.brand small{display:block;color:var(--cream);font-size:.65rem;letter-spacing:4px;margin-top:5px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--cream);text-decoration:none;font-size:.9rem}nav a:hover{color:var(--gold)}
+.hero{min-height:78vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:7% 8%;gap:40px;background:radial-gradient(ellipse at 70% 35%,#4a2d2b 0,#201716 40%,#100e0d 75%)}
+.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:.75rem}.hero h1{font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.02;font-weight:normal;margin:18px 0}.hero h1 em{color:var(--gold);font-weight:normal}.hero p{color:var(--muted);font-family:Arial,sans-serif;line-height:1.8;max-width:540px}
+.hero-art{min-height:440px;border:1px solid #82633b;border-radius:48% 48% 8px 8px;background:linear-gradient(145deg,#a87961,#402625 45%,#15100e);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;box-shadow:0 0 70px #0008}.hero-art span{font-size:2rem;color:#f3dfbf;letter-spacing:3px}.hero-art small{display:block;font-family:Arial,sans-serif;letter-spacing:3px;margin-top:12px;font-size:.7rem}
+.btn{display:inline-block;padding:13px 22px;background:var(--gold);color:#17110b;text-decoration:none;border:0;font-family:Arial,sans-serif;font-weight:bold;cursor:pointer;margin:10px 8px 0 0}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+section{padding:75px 8%}.section-title{text-align:center;margin-bottom:40px}.section-title h2{font-size:2.5rem;font-weight:normal;margin:12px}.section-title p{color:var(--muted);font-family:Arial,sans-serif}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid #3e3024;padding:25px}.card h3{color:var(--gold);font-weight:normal;font-size:1.35rem}.card p{font-family:Arial,sans-serif;color:var(--muted);line-height:1.6}.price{font-size:1.3rem;color:var(--cream)}
+.about{background:#211817;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-art{min-height:300px;background:linear-gradient(130deg,#6b4640,#241716);display:grid;place-items:center;border:1px solid #6d5236;color:var(--gold);font-size:2rem;text-align:center;padding:25px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery div{min-height:190px;background:linear-gradient(145deg,#754f46,#251817);display:grid;place-items:center;color:#e4c89d;border:1px solid #634a34;text-align:center;padding:20px}
+.contact{background:linear-gradient(120deg,#281b19,#100e0d);text-align:center}.contact p{color:var(--muted);font-family:Arial,sans-serif}
+footer{padding:30px 8%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid #3d2e23;color:var(--muted);font-family:Arial,sans-serif;font-size:.85rem}
+.floating{position:fixed;right:18px;bottom:18px;z-index:6;display:flex;flex-direction:column;gap:10px}.floating a{border-radius:50%;width:52px;height:52px;display:grid;place-items:center;text-decoration:none;color:#fff;font: bold 1.2rem Arial;box-shadow:0 4px 18px #0008}.wa{background:#25d366}.call{background:#b78b4b}.ig{background:#c13584}
+.admin{position:fixed;left:18px;bottom:18px;z-index:7}.admin-panel{display:none;position:fixed;inset:5%;z-index:10;background:#171210;border:1px solid var(--gold);padding:24px;overflow:auto;box-shadow:0 0 0 100vw #000a}.admin-panel.open{display:block}.admin-panel h2{color:var(--gold)}.admin-panel label{display:block;margin:14px 0 5px;font-family:Arial,sans-serif}.admin-panel input,.admin-panel textarea{width:100%;padding:10px;background:#2a211d;border:1px solid #6b5037;color:white}.admin-panel textarea{min-height:75px}.warning{color:#f2c28b;font-family:Arial,sans-serif;line-height:1.5}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}.hero,.about{grid-template-columns:1fr}.hero-art{min-height:280px}.cards,.gallery{grid-template-columns:1fr}.section-title h2{font-size:2rem}section{padding:55px 6%}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand" id="brandName">Luxe Bride By Himaja<small>BRIDAL BEAUTY • MAKEUP • STYLING</small></div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#locations">Locations</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div class="hero">
+<div><div class="eyebrow">Your special day, beautifully yours</div><h1>Elegance that<br><em>stays with you.</em></h1><p>Luxury bridal makeup and beauty styling, thoughtfully created to celebrate your unique look and your unforgettable moments.</p><a class="btn" href="#contact">Enquire / Book Now</a><a class="btn outline" href="#services">Explore Services</a></div>
+<div class="hero-art"><div><span>LUXE BRIDE</span><small>BY HIMaja</small><small>BEAUTY • GRACE • YOU</small></div></div>
+</div>
+<section id="services"><div class="section-title"><div class="eyebrow">Our signature services</div><h2>Beauty for every occasion</h2><p>Service names, details and prices can be updated by the website owner.</p></div><div class="cards" id="serviceCards"></div></section>
+<section class="about" id="about"><div class="about-art">Luxe Bride<br>By Himaja</div><div><div class="eyebrow">Meet your artist</div><h2>Every bride deserves to feel extraordinary.</h2><p style="font-family:Arial,sans-serif;color:var(--muted);line-height:1.8">A personalised beauty experience with attention to detail, a graceful finish and a look that feels like you. Add your artist bio, qualifications and brand story here.</p><a class="btn" href="#contact">Get in touch</a></div></section>
+<section id="gallery"><div class="section-title"><div class="eyebrow">The Luxe look</div><h2>Bridal Gallery</h2><p>Replace these sample tiles with your own bridal photos and reels.</p></div><div class="gallery"><div>Bridal Makeup Photo 1</div><div>Engagement Look</div><div>Reception Glam</div><div>Traditional Bridal Look</div><div>HD Makeup Look</div><div>Party & Occasion Makeup</div></div></section>
+<section id="locations"><div class="section-title"><div class="eyebrow">Where we work</div><h2>Service Locations</h2><p id="locationText">Studio appointments and selected on-location services. Contact us to check availability in your city.</p></div></section>
+<section class="contact" id="contact"><div class="eyebrow">Let’s make your day beautiful</div><h2>Ready to book your look?</h2><p>Message us with your event date, location and preferred service.</p><a class="btn" id="bookWhatsApp" href="#" target="_blank">WhatsApp Booking</a><a class="btn outline" id="bookInstagram" href="#" target="_blank">View Instagram</a></section>
+</main>
+<footer><span>© <span id="year"></span> Luxe Bride By Himaja</span><span>Bridal Beauty • Makeup • Styling</span><span>Made with elegance</span></footer>
+<div class="floating"><a class="wa" id="floatWA" href="#" target="_blank" aria-label="WhatsApp">✉</a><a class="call" id="floatCall" href="#" aria-label="Call">☎</a><a class="ig" id="floatIG" href="#" target="_blank" aria-label="Instagram">◎</a></div>
+<button class="btn admin" onclick="openAdmin()">Owner Edit</button>
+<div class="admin-panel" id="adminPanel"><button class="btn outline" onclick="closeAdmin()">Close</button><h2>Owner Website Editor</h2><p class="warning">Prototype editor: changes are saved only in this browser. This is not a secure live admin login. Before publishing, connect a protected server-side admin account and database.</p>
+<label>WhatsApp number (country code, digits only)</label><input id="editPhone" placeholder="91XXXXXXXXXX">
+<label>Instagram profile URL</label><input id="editInstagram" placeholder="https://instagram.com/yourprofile">
+<label>Service locations</label><textarea id="editLocations"></textarea>
+<label>Services (one per line: Name | Price | Description)</label><textarea id="editServices"></textarea>
+<label>Brand tagline</label><input id="editTagline">
+<button class="btn" onclick="saveEdits()">Save Website Content</button><button class="btn outline" onclick="resetEdits()">Reset Demo Content</button>
+</div>
+<script>
+const defaults={phone:"",instagram:"https://instagram.com/",locations:"Studio appointments and selected on-location services. Contact us to check availability in your city.",tagline:"Luxury bridal makeup and beauty styling, thoughtfully created to celebrate your unique look and your unforgettable moments.",services:[["Bridal Makeup","Contact for price","A personalised bridal look for your special day."],["Engagement Makeup","Contact for price","Elegant makeup for engagement and pre-wedding events."],["Reception Makeup","Contact for price","Glamorous styling for your reception."],["Party Makeup","Contact for price","Beauty styling for parties and celebrations."],["HD Makeup","Contact for price","A refined, camera-ready makeup experience."],["Saree Pre-Pleating","Contact for price","Professional saree pre-pleating and styling."]]};
+function getData(){try{return JSON.parse(localStorage.getItem("luxeSiteData"))||defaults}catch(e){return defaults}}
+function render(){let d=getData();document.getElementById("serviceCards").innerHTML=d.services.map(s=>`<article class="card"><h3>${esc(s[0])}</h3><div class="price">${esc(s[1])}</div><p>${esc(s[2])}</p></article>`).join("");document.getElementById("locationText").textContent=d.locations;document.querySelector(".hero p").textContent=d.tagline;let wa=d.phone?"https://wa.me/"+d.phone:"https://wa.me/";document.getElementById("bookWhatsApp").href=wa;document.getElementById("floatWA").href=wa;document.getElementById("floatCall").href=d.phone?"tel:+"+d.phone:"tel:";document.getElementById("bookInstagram").href=d.instagram;document.getElementById("floatIG").href=d.instagram;document.getElementById("year").textContent=new Date().getFullYear()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function openAdmin(){let d=getData();document.getElementById("editPhone").value=d.phone;document.getElementById("editInstagram").value=d.instagram;document.getElementById("editLocations").value=d.locations;document.getElementById("editTagline").value=d.tagline;document.getElementById("editServices").value=d.services.map(s=>s.join(" | ")).join("\n");document.getElementById("adminPanel").classList.add("open")}
+function closeAdmin(){document.getElementById("adminPanel").classList.remove("open")}
+function saveEdits(){let services=document.getElementById("editServices").value.split("\n").map(x=>x.split("|").map(y=>y.trim())).filter(x=>x[0]).map(x=>[x[0],x[1]||"Contact for price",x[2]||"Ask us for details"]);let d={phone:document.getElementById("editPhone").value.replace(/\D/g,""),instagram:document.getElementById("editInstagram").value,locations:document.getElementById("editLocations").value,tagline:document.getElementById("editTagline").value,services};localStorage.setItem("luxeSiteData",JSON.stringify(d));render();closeAdmin();alert("Saved in this browser. Secure live publishing needs a backend admin account and database.")}
+function resetEdits(){localStorage.removeItem("luxeSiteData");render();openAdmin()}
+render();
+</script>
+</body></html>
